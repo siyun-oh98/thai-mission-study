@@ -1,9 +1,17 @@
 {
-  "updated_at": "2026-12-01",
-  "checked_at": "2026-11-30T22:26:47.069Z",
+  "updated_at": "2026-12-02",
+  "checked_at": "2026-12-01T21:10:58.397Z",
   "coupon_login_ok": false,
   "coupon_ok_count": 0,
   "added": [],
   "removed": [],
-  "record_lows": []
+  "record_lows": [
+    {
+      "id": "7737000",
+      "name": "팔레트 클럽 후드 티셔츠_로얄 블루",
+      "brand": "블루썬플라워",
+      "price": 121130,
+      "url": "https://www.musinsa.com/products/7737000"
+    }
+  ]
 }
