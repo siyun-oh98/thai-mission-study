@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-02",
-  "checked_at": "2026-12-01T21:10:58.397Z",
+  "checked_at": "2026-12-02T03:26:08.336Z",
   "coupon_login_ok": false,
   "coupon_ok_count": 0,
   "added": [],
@@ -12,6 +12,13 @@
       "brand": "블루썬플라워",
       "price": 121130,
       "url": "https://www.musinsa.com/products/7737000"
+    },
+    {
+      "id": "6111131",
+      "name": "DEN765 Raw Routine Wide Chino (Olive Charcoal)",
+      "brand": "덴메이드",
+      "price": 64370,
+      "url": "https://www.musinsa.com/products/6111131"
     }
   ]
 }
