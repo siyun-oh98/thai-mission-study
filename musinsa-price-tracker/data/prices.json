@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12",
-  "checked_at": "2026-12-12T02:24:20.908Z",
+  "updated_at": "2026-12-13",
+  "checked_at": "2026-12-12T18:19:20.872Z",
   "items": [
     {
       "id": "6364511",
@@ -228,9 +228,9 @@
       "name": "DEN765 Raw Routine Wide Chino (Olive Charcoal)",
       "brand": "덴메이드",
       "url": "https://www.musinsa.com/products/6111131",
-      "price": 62290,
+      "price": 63830,
       "lowest_price": 62290,
-      "discount_pct": 36,
+      "discount_pct": 35,
       "record_low_date": "2026-12-08",
       "coupon_price": 63830,
       "estimated_price_with_mileage": 59362,
@@ -289,5 +289,5 @@
       "coupon_as_of": "2026-12-12"
     }
   ],
-  "coupon_login_ok": true
+  "coupon_login_ok": false
 }
