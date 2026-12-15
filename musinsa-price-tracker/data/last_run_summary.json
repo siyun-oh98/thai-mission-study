@@ -1,14 +1,9 @@
 {
-  "updated_at": "2026-12-15",
-  "checked_at": "2026-12-15T06:32:34.290Z",
+  "updated_at": "2026-12-16",
+  "checked_at": "2026-12-15T23:12:43.913Z",
   "coupon_login_ok": false,
   "coupon_ok_count": 0,
   "added": [],
-  "removed": [
-    {
-      "id": "6364511",
-      "name": "[시티 레저] 그리드 폴라 플리스 바라클라바 후디드 집업 [라이트 그레이]"
-    }
-  ],
+  "removed": [],
   "record_lows": []
 }
