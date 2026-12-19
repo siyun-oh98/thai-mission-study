@@ -1,9 +1,17 @@
 {
   "updated_at": "2026-12-19",
-  "checked_at": "2026-12-18T15:43:18.994Z",
+  "checked_at": "2026-12-19T09:16:37.699Z",
   "coupon_login_ok": false,
   "coupon_ok_count": 0,
   "added": [],
   "removed": [],
-  "record_lows": []
+  "record_lows": [
+    {
+      "id": "6276975",
+      "name": "써모메쉬 오버핏 숏슬리브 (4color)",
+      "brand": "무신사 스탠다드 스포츠",
+      "price": 30520,
+      "url": "https://www.musinsa.com/products/6276975"
+    }
+  ]
 }
