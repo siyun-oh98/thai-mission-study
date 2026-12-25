@@ -11,9 +11,9 @@
       "lowest_price": 108000,
       "discount_pct": 15,
       "record_low_date": "2026-12-07",
-      "coupon_price": 128250,
-      "estimated_price_with_mileage": 119273,
-      "coupon_as_of": "2026-12-24"
+      "coupon_price": 121500,
+      "estimated_price_with_mileage": 112995,
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "3271527",
@@ -26,7 +26,7 @@
       "record_low_date": "2026-11-26",
       "coupon_price": 29900,
       "estimated_price_with_mileage": 27807,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "5760978",
@@ -39,7 +39,7 @@
       "record_low_date": "2026-11-26",
       "coupon_price": 59420,
       "estimated_price_with_mileage": 55261,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "5915560",
@@ -52,7 +52,7 @@
       "record_low_date": null,
       "coupon_price": 39900,
       "estimated_price_with_mileage": 37107,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6979608",
@@ -65,7 +65,7 @@
       "record_low_date": "2026-12-11",
       "coupon_price": 49900,
       "estimated_price_with_mileage": 46407,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6276975",
@@ -78,7 +78,7 @@
       "record_low_date": "2026-12-19",
       "coupon_price": 37690,
       "estimated_price_with_mileage": 35052,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6276985",
@@ -91,7 +91,7 @@
       "record_low_date": "2026-12-17",
       "coupon_price": 41460,
       "estimated_price_with_mileage": 38558,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6696695",
@@ -104,7 +104,7 @@
       "record_low_date": "2026-11-23",
       "coupon_price": 13900,
       "estimated_price_with_mileage": 12927,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "7362621",
@@ -117,7 +117,7 @@
       "record_low_date": null,
       "coupon_price": 329000,
       "estimated_price_with_mileage": 305970,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "7269944",
@@ -130,7 +130,7 @@
       "record_low_date": "2026-11-24",
       "coupon_price": 78400,
       "estimated_price_with_mileage": 72912,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "1989228",
@@ -143,7 +143,7 @@
       "record_low_date": null,
       "coupon_price": 59900,
       "estimated_price_with_mileage": 55707,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6104960",
@@ -156,7 +156,7 @@
       "record_low_date": "2026-11-22",
       "coupon_price": 15090,
       "estimated_price_with_mileage": 14034,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "4672727",
@@ -169,7 +169,7 @@
       "record_low_date": null,
       "coupon_price": 45900,
       "estimated_price_with_mileage": 42687,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "5224144",
@@ -182,7 +182,7 @@
       "record_low_date": null,
       "coupon_price": 25250,
       "estimated_price_with_mileage": 23483,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "4052612",
@@ -193,9 +193,9 @@
       "lowest_price": 58390,
       "discount_pct": 30,
       "record_low_date": "2026-10-28",
-      "coupon_price": 62890,
-      "estimated_price_with_mileage": 58488,
-      "coupon_as_of": "2026-12-24"
+      "coupon_price": 80990,
+      "estimated_price_with_mileage": 75321,
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "4134331",
@@ -208,7 +208,7 @@
       "record_low_date": "2026-11-22",
       "coupon_price": 145490,
       "estimated_price_with_mileage": 135306,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6111131",
@@ -221,7 +221,7 @@
       "record_low_date": "2026-12-24",
       "coupon_price": 59990,
       "estimated_price_with_mileage": 55791,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6719778",
@@ -234,7 +234,7 @@
       "record_low_date": "2026-12-23",
       "coupon_price": 29990,
       "estimated_price_with_mileage": 27891,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6908818",
@@ -247,7 +247,7 @@
       "record_low_date": "2026-11-18",
       "coupon_price": 89890,
       "estimated_price_with_mileage": 83598,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6985518",
@@ -260,7 +260,7 @@
       "record_low_date": "2026-10-14",
       "coupon_price": 29900,
       "estimated_price_with_mileage": 27807,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     },
     {
       "id": "6660440",
@@ -273,7 +273,7 @@
       "record_low_date": "2026-12-17",
       "coupon_price": 63890,
       "estimated_price_with_mileage": 59418,
-      "coupon_as_of": "2026-12-24"
+      "coupon_as_of": "2026-12-25"
     }
   ],
   "coupon_login_ok": false
