@@ -1,17 +1,9 @@
 {
-  "updated_at": "2027-01-01",
-  "checked_at": "2027-01-01T11:10:22.258Z",
+  "updated_at": "2027-01-02",
+  "checked_at": "2027-01-01T15:18:03.947Z",
   "coupon_login_ok": false,
   "coupon_ok_count": 0,
   "added": [],
   "removed": [],
-  "record_lows": [
-    {
-      "id": "5224144",
-      "name": "반다나 스카프 러닝 멀티스카프 통기성 메쉬 두건 URH - A - 004 - BREEZE - BK",
-      "brand": "유알에이치",
-      "price": 22280,
-      "url": "https://www.musinsa.com/products/5224144"
-    }
-  ]
+  "record_lows": []
 }
