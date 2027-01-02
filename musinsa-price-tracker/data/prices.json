@@ -1,6 +1,6 @@
 {
   "updated_at": "2027-01-02",
-  "checked_at": "2027-01-01T17:18:31.889Z",
+  "checked_at": "2027-01-02T10:27:43.736Z",
   "items": [
     {
       "id": "7737000",
@@ -276,5 +276,5 @@
       "coupon_as_of": "2027-01-02"
     }
   ],
-  "coupon_login_ok": true
+  "coupon_login_ok": false
 }
